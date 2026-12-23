@@ -1,6 +1,6 @@
 # Cybersecurity Catalog
 
-Private umbrella catalog for the **21** repositories in the SudarshanTechLabs **Cybersecurity** category.
+Private umbrella catalog for the **23** repositories in the SudarshanTechLabs **Cybersecurity** category.
 
 ## Repositories
 
@@ -12,8 +12,10 @@ Private umbrella catalog for the **21** repositories in the SudarshanTechLabs **
 | [CSPGuardian](https://github.com/SUDARSHANCHAUDHARI/CSPGuardian) | Website security header and iframe policy analyzer for CSP, CORS, cookies, and framing risks. | Python | Public |
 | [CustomIDSScript](https://github.com/SUDARSHANCHAUDHARI/CustomIDSScript) | Simple Linux log IDS with local rules, terminal alerts, and Markdown/JSON reports. | Python | Public |
 | [DeviceWatchOS](https://github.com/SUDARSHANCHAUDHARI/DeviceWatchOS) | Security and health monitoring MVP for Linux devices, kiosks, signage players, and edge systems. | Python | Public |
+| [DNSRebindLab](https://github.com/SUDARSHANCHAUDHARI/DNSRebindLab) | Local-only lab that shows how DNS rebinding works and which defenses stop it. | Python | Private |
 | [ExploitationVisibility](https://github.com/SUDARSHANCHAUDHARI/ExploitationVisibility) | Detection engineering lab for comparing expected attack signals against collected logs. | Python | Public |
 | [GhostWireSentinel](https://github.com/SUDARSHANCHAUDHARI/GhostWireSentinel) | AI-assisted endpoint threat hunting for stealth persistence, baseline drift, and suspicious outbound behavior. | Python | Public |
+| [JWTInspector](https://github.com/SUDARSHANCHAUDHARI/JWTInspector) | Offline JWT decoder with a severity-graded list of weak spots. | Python | Private |
 | [NetworkBaseline](https://github.com/SUDARSHANCHAUDHARI/NetworkBaseline) | Network baseline lab for flagging unusual sources, ports, and connection volume. | Python | Public |
 | [PhishGuardAI](https://github.com/SUDARSHANCHAUDHARI/PhishGuardAI) | Phishing email analyzer for headers, sender mismatch, suspicious links, and plain-English risk explanations. | Python | Public |
 | [PortScanLab](https://github.com/SUDARSHANCHAUDHARI/PortScanLab) | Defensive lab for detecting Nmap-like port scanning behavior from firewall logs. | Python | Public |
