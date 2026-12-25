@@ -1,47 +1,25 @@
 # Cybersecurity Category Audit
 
-Audit date: 2026-08-10
+Audit date: 2026-12-25
 
 ## Summary
 
-- Repositories: 21
-- Private: 0
+- Repositories: 23
+- Private: 2
 - Public: 21
 - Archived: 0
-- Root README present: 21/21
-- Local repositories with uncommitted changes: 21/21
+- Root README present: 23/23
+- Local repositories with uncommitted changes: 0/23
 
 ## Primary languages
 
 | Language | Repositories |
 |---|---:|
-| Python | 21 |
+| Python | 23 |
 
 ## Local worktrees requiring care
 
-These repositories had local changes during inventory. The catalog process did not edit, stage, commit, stash, or discard them:
-
-- AttackReplayStudio (1 status entries)
-- AutoPatchAI (1 status entries)
-- BeaconingTrafficDetector (1 status entries)
-- CSPGuardian (1 status entries)
-- CustomIDSScript (1 status entries)
-- DeviceWatchOS (1 status entries)
-- ExploitationVisibility (1 status entries)
-- GhostWireSentinel (1 status entries)
-- NetworkBaseline (1 status entries)
-- PhishGuardAI (1 status entries)
-- PortScanLab (1 status entries)
-- PromptLeakScanner (1 status entries)
-- RepoSentinelAI (1 status entries)
-- ReverseShellStudy (1 status entries)
-- RuleTuningLab (1 status entries)
-- ScreenWallSecurityMonitor (1 status entries)
-- ShadowSurface (1 status entries)
-- SOCSimulationLab (1 status entries)
-- SSHBruteForceDetector (1 status entries)
-- ThreatLensAI (1 status entries)
-- WebAttackDetection (1 status entries)
+No local repository in this category had uncommitted changes during the inventory.
 
 ## Missing root README files
 
