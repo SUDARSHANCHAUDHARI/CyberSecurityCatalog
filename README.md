@@ -1,6 +1,6 @@
 # Cybersecurity Catalog
 
-Private umbrella catalog for the **23** repositories in the SudarshanTechLabs **Cybersecurity** category.
+Catalog of the **23** repositories in the SudarshanTechLabs **Cybersecurity** category.
 
 ## Repositories
 
